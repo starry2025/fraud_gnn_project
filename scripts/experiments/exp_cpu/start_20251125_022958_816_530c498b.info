@@ -1,0 +1,13 @@
+﻿start_time: 2025-11-25T02:29:58.8213229+08:00
+script_dir: C:\Users\Lenovo\Desktop\文档\fraud_gnn_project\scripts
+save_dir: C:\Users\Lenovo\Desktop\文档\fraud_gnn_project\scripts\experiments\exp_cpu
+out_file: C:\Users\Lenovo\Desktop\文档\fraud_gnn_project\scripts\experiments\exp_cpu\train_20251125_022958_816_530c498b.out
+err_file: C:\Users\Lenovo\Desktop\文档\fraud_gnn_project\scripts\experiments\exp_cpu\train_20251125_022958_816_530c498b.err
+device: cpu
+epochs: 42
+batch_size: 2
+num_workers: 4
+log_interval: 50
+no_grad_log: True
+resume: 
+launched_pid: 18780

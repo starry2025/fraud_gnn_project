@@ -1,0 +1,41 @@
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  windows_dir: "data/processed/windows"
+  graph_cache_dir: "data/graph_cache"
+  time_granularity: "month"
+  sync_window: 12
+  asyn_window_len: 4
+  asyn_intervals: 3
+
+
+model:
+  encoder_hidden: 64
+  gnn_hidden: 64
+  gnn_layers: 2
+  query_type: "hybrid"
+  dropout: 0.2
+  feat_in: 8
+
+training:
+  device: "cpu"
+  lr: 1e-3
+  batch_size: 2        # CPU: 小 batch，按内存/速度可改为 1~4
+  epochs: 50           # 夜跑初始建议 50，之后根据估时可增
+  edge_lr: 1e-4
+  weight_decay: 1e-5
+  grad_clip: 1.0
+  num_workers: 4       # CPU: 推荐 2~8，视核数与 IO 情况调整
+  save_dir: "experiments/exp_cpu"
+  save_every_epochs: 1
+
+loss:
+  lambda_sparsity: 1e-3
+  class_weight: null
+
+logging:
+  use_wandb: false
+  project: "fraud_gnn_cpu"
+  log_interval: 20
+  save_a_hat_interval: 500
+  save_tensors_interval: 1000

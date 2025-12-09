@@ -1,0 +1,11 @@
+# data and checkpoints
+data/
+checkpoints/
+*.parquet
+*.xlsx
+
+# Python artifacts
+__pycache__/
+*.pyc
+.env
+venv/

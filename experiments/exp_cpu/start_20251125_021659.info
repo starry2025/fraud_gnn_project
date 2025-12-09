@@ -1,0 +1,11 @@
+﻿start_time: 2025-11-25T02:16:59.5039692+08:00
+device: cpu
+epochs: 42
+batch_size: 2
+num_workers: 4
+log_interval: 50
+resume: 
+train_script: train_cpu.py
+out_file: experiments\exp_cpu\train_20251125_021659.out
+err_file: experiments\exp_cpu\train_20251125_021659.err
+pid_file: experiments\exp_cpu\train.pid
